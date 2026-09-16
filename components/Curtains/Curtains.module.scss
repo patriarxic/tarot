@@ -1,0 +1,55 @@
+@use "../../styles/abstracts" as *;
+
+.curtainLeft,
+.curtainRight {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: auto;
+  user-select: none;
+  pointer-events: none;
+  z-index: 0;
+  display: none;
+
+  @include tablet-up {
+    display: block;
+  }
+
+  img {
+    width: auto;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.curtainLeft {
+  @include tablet-up {
+    left: -40%;
+  }
+
+  @include large-tablet-up {
+    left: -25%;
+  }
+
+  @include desktop-up {
+    left: -5%;
+  }
+}
+
+.curtainRight {
+  @include tablet-up {
+    right: -40%;
+  }
+
+  @include large-tablet-up {
+    right: -25%;
+  }
+
+  @include desktop-up {
+    right: -5%;
+  }
+
+  img {
+    transform: scaleX(-1);
+  }
+}

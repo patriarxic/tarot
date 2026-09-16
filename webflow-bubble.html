@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tarot Embed Bridge</title>
+    <!--
+      Legacy bubble embed — invitation now lives inside the Next.js iframe
+      (IdleInvitation). This script only keeps the iframe interactive and
+      forwards OPEN_GAME if an external trigger posts it.
+    -->
+    <style>
+      #tarot-bubble-root {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="tarot-bubble-root" aria-hidden="true"></div>
+
+    <script>
+      (function () {
+        function setIframePointerEvents(value) {
+          const iframe = document.getElementById("tarot-game-iframe");
+          if (iframe) {
+            iframe.style.pointerEvents = value;
+          }
+        }
+
+        // Idle invitation CTA lives inside the iframe — keep it clickable
+        setIframePointerEvents("auto");
+
+        // Safety: if something still posts OPEN_GAME to the top window,
+        // forward it into the game iframe.
+        window.addEventListener("message", function (event) {
+          if (!event.data || !event.data.type) return;
+
+          if (event.data.type === "OPEN_GAME") {
+            const iframe = document.getElementById("tarot-game-iframe");
+            if (iframe && iframe.contentWindow) {
+              iframe.contentWindow.postMessage({ type: "OPEN_GAME" }, "*");
+            }
+            setIframePointerEvents("auto");
+          }
+
+          if (event.data.type === "CLOSE_GAME") {
+            // Exit returns to the idle teaser inside the app —
+            // do not disable pointer events.
+            setIframePointerEvents("auto");
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
