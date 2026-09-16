@@ -1,0 +1,340 @@
+{
+  "triplets": [
+    {
+      "id": 1,
+      "meaning": "Η φροντίδα των ανθρώπων είναι το κλειδί για το μέλλον.",
+      "product": "Fitpass",
+      "cards": [
+        {
+          "id": 1,
+          "category": "problem",
+          "name": "Η Δοκιμασία των Ταλέντων",
+          "meaning": "Η διατήρηση των ταλέντων είναι ο πιο δύσκολος γρίφος.",
+          "image": "/images/cards/problem/PROBLEM_B SIDE.png"
+        },
+        {
+          "id": 2,
+          "category": "prediction",
+          "name": "Η Δύναμη του Wellbeing",
+          "meaning": "Το wellbeing παύει να είναι κάτι «extra» και γίνεται μέτρο επιτυχίας.",
+          "image": "/images/cards/prediction/PREDICTION_B SIDE.png"
+        },
+        {
+          "id": 3,
+          "category": "solution",
+          "name": "Το Fitpass της Ενέργειας",
+          "meaning": "Η σωματική και ψυχική ευεξία γίνονται καθημερινή πραγματικότητα.",
+          "image": "/images/cards/solution/SOLUTION_B SIDE.png"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "meaning": "Η εταιρική κουλτούρα προσελκύει τα κορυφαία ταλέντα.",
+      "product": "FlexOne",
+      "cards": [
+        {
+          "id": 4,
+          "category": "problem",
+          "name": "Η Αναζήτηση των Εκλεκτών",
+          "meaning": "Για να βρεις ταλέντα, πρέπει πρώτα να χτίσεις θετική κουλτούρα.",
+          "image": "/images/cards/problem/PROBLEM_B SIDE2.png"
+        },
+        {
+          "id": 5,
+          "category": "prediction",
+          "name": "Η Λάμψη του Εργοδότη",
+          "meaning": "Το 2026 θα είναι η χρονιά του employer branding.",
+          "image": "/images/cards/prediction/PREDICTION_B SIDE2.png"
+        },
+        {
+          "id": 6,
+          "category": "solution",
+          "name": "Η Κάρτα της Ευελιξίας",
+          "meaning": "Η ευελιξία στις παροχές κάνει την εταιρεία ακαταμάχητη.",
+          "image": "/images/cards/solution/SOLUTION_B SIDE2.png"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "meaning": "Η γεφύρωση των γενεών έρχεται μέσα από την κατανόηση.",
+      "product": "FlexOne",
+      "cards": [
+        {
+          "id": 7,
+          "category": "problem",
+          "name": "Η Ρωγμή των Γενεών",
+          "meaning": "Οι γενιές δεν μιλούν πάντα την ίδια γλώσσα.",
+          "image": "/images/cards/problem/PROBLEM_B SIDE3.png"
+        },
+        {
+          "id": 8,
+          "category": "prediction",
+          "name": "Η Εποχή της Εξατομίκευσης",
+          "meaning": "Το 2026 το One-size-fits-all πεθαίνει.",
+          "image": "/images/cards/prediction/PREDICTION_B SIDE3.png"
+        },
+        {
+          "id": 9,
+          "category": "solution",
+          "name": "Η Κάρτα της Εξατομίκευσης",
+          "meaning": "Κάθε εργαζόμενος απολαμβάνει παροχές κομμένες στα μέτρα του.",
+          "image": "/images/cards/solution/SOLUTION_B SIDE3.png"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "meaning": "Η αλλαγή είναι η μόνη σταθερά για την πρόοδο.",
+      "product": "FlexOne",
+      "cards": [
+        {
+          "id": 10,
+          "category": "problem",
+          "name": "Η Σκιά της Μεταμόρφωσης",
+          "meaning": "Η αλλαγή φοβίζει, αλλά η στασιμότητα κοστίζει περισσότερο.",
+          "image": "/images/cards/problem/PROBLEM_B SIDE4.png"
+        },
+        {
+          "id": 11,
+          "category": "prediction",
+          "name": "Η Αφύπνιση της Γνώσης",
+          "meaning": "Το 2026 η γνώση ξυπνά.",
+          "image": "/images/cards/prediction/PREDICTION_B SIDE4.png"
+        },
+        {
+          "id": 12,
+          "category": "solution",
+          "name": "Η Κάρτα της Προόδου",
+          "meaning": "Η πρόοδος έρχεται μέσα από εργαλεία που εξελίσσονται διαρκώς.",
+          "image": "/images/cards/solution/SOLUTION_B SIDE4.png"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "meaning": "Η σιωπή σπάει όταν η εκτίμηση γίνεται πράξη.",
+      "product": "FlexOne",
+      "cards": [
+        {
+          "id": 13,
+          "category": "problem",
+          "name": "Η Σιωπηλή Απόσυρση",
+          "meaning": "Η σιωπηλή παραίτηση είναι σημάδι αποσύνδεσης.",
+          "image": "/images/cards/problem/PROBLEM_B SIDE5.png"
+        },
+        {
+          "id": 14,
+          "category": "prediction",
+          "name": "Η Φωνή του HR",
+          "meaning": "Το 2026, οι άνθρωποι αρχίζουν να μιλούν ξανά.",
+          "image": "/images/cards/prediction/PREDICTION_B SIDE5.png"
+        },
+        {
+          "id": 15,
+          "category": "solution",
+          "name": "Η Προσφορά της Αναγνώρισης",
+          "meaning": "Η αναγνώριση ενδυναμώνει τους δεσμούς και την αφοσίωση.",
+          "image": "/images/cards/solution/SOLUTION_B SIDE5.png"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "meaning": "Η τεχνολογία ενισχύει, δεν αντικαθιστά τον άνθρωπο.",
+      "product": "FlexOne",
+      "cards": [
+        {
+          "id": 16,
+          "category": "problem",
+          "name": "Η Επέλαση των Μηχανών",
+          "meaning": "Η ταχύτητα της τεχνολογίας φέρνει αβεβαιότητα.",
+          "image": "/images/cards/problem/PROBLEM_B SIDE6.png"
+        },
+        {
+          "id": 17,
+          "category": "prediction",
+          "name": "Η Μύηση στην Τεχνολογία",
+          "meaning": "Η τεχνολογία βρίσκει τον ρόλο της δίπλα στον άνθρωπο.",
+          "image": "/images/cards/prediction/PREDICTION_B SIDE6.png"
+        },
+        {
+          "id": 18,
+          "category": "solution",
+          "name": "Η Κάρτα της Εξέλιξης",
+          "meaning": "Ψηφιακές λύσεις που απλοποιούν την καθημερινότητα.",
+          "image": "/images/cards/solution/SOLUTION_B SIDE6.png"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "meaning": "Η ισορροπία προσωπικής και επαγγελματικής ζωής φέρνει ευημερία.",
+      "product": "Fitpass",
+      "cards": [
+        {
+          "id": 19,
+          "category": "problem",
+          "name": "Η Ισορροπία που Ραγίζει",
+          "meaning": "Το Work-life balance είναι πιο εύθραυστο από ποτέ.",
+          "image": "/images/cards/problem/PROBLEM_B SIDE7.png"
+        },
+        {
+          "id": 20,
+          "category": "prediction",
+          "name": "Ο Κύκλος της Ευεξίας",
+          "meaning": "Το 2026 η ισορροπία γίνεται τρόπος ζωής.",
+          "image": "/images/cards/prediction/PREDICTION_B SIDE7.png"
+        },
+        {
+          "id": 21,
+          "category": "solution",
+          "name": "Το Fitpass της Ευεξίας",
+          "meaning": "Ένας κόσμος ευεξίας και άθλησης ανοίγεται μπροστά σου.",
+          "image": "/images/cards/solution/SOLUTION_B SIDE7.png"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "meaning": "Η επιβράβευση είναι ο καθρέφτης της αξίας.",
+      "product": "FlexOne",
+      "cards": [
+        {
+          "id": 22,
+          "category": "problem",
+          "name": "Η Αναζήτηση Αναγνώρισης",
+          "meaning": "Η ανησυχία της αναγνώρισης επηρεάζει την ηθική.",
+          "image": "/images/cards/problem/PROBLEM_B SIDE8.png"
+        },
+        {
+          "id": 23,
+          "category": "prediction",
+          "name": "Ο Καθρέφτης που Ανταποδίδει",
+          "meaning": "Το 2026 η έμπνευση ξυπνά ξανά.",
+          "image": "/images/cards/prediction/PREDICTION_B SIDE8.png"
+        },
+        {
+          "id": 24,
+          "category": "solution",
+          "name": "Το Δώρο της Επιβράβευσης",
+          "meaning": "Το ιδανικό δώρο για κάθε στιγμή επιτυχίας.",
+          "image": "/images/cards/solution/SOLUTION_B SIDE8.png"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "meaning": "Το κίνητρο πηγάζει από την ελευθερία επιλογής.",
+      "product": "FlexOne",
+      "cards": [
+        {
+          "id": 25,
+          "category": "problem",
+          "name": "Ο Κόμπος στο Χτένι",
+          "meaning": "Χωρίς κίνητρο, η απόδοση μπλοκάρει.",
+          "image": "/images/cards/problem/PROBLEM_B SIDE9.png"
+        },
+        {
+          "id": 26,
+          "category": "prediction",
+          "name": "Ο Άνθρωπος στο Επίκεντρο",
+          "meaning": "Το 2026 η έμπνευση επιστρέφει.",
+          "image": "/images/cards/prediction/PREDICTION_B SIDE9.png"
+        },
+        {
+          "id": 27,
+          "category": "solution",
+          "name": "Η Ένωση των Παροχών",
+          "meaning": "Όλες οι παροχές ενώνονται σε μία κάρτα ελευθερίας.",
+          "image": "/images/cards/solution/SOLUTION_B SIDE9.png"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "meaning": "Η αναγέννηση έρχεται μέσα από την ψυχική και σωματική υγεία.",
+      "product": "Fitpass",
+      "cards": [
+        {
+          "id": 28,
+          "category": "problem",
+          "name": "Η Εξαντλημένη Φλόγα",
+          "meaning": "Το burnout λειτουργεί σιωπηλά, αλλά αφήνει σημάδια.",
+          "image": "/images/cards/problem/PROBLEM_B SIDE10.png"
+        },
+        {
+          "id": 29,
+          "category": "prediction",
+          "name": "Η Αναγέννηση της Φλόγας",
+          "meaning": "Το 2026 εστιάζει στην ψυχική ευεξία.",
+          "image": "/images/cards/prediction/PREDICTION_B SIDE10.png"
+        },
+        {
+          "id": 30,
+          "category": "solution",
+          "name": "Το Fitpass της Ισορροπίας",
+          "meaning": "Η ισορροπία αποκαθίσταται μέσα από την κίνηση.",
+          "image": "/images/cards/solution/SOLUTION_B SIDE10.png"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "meaning": "Η εμπιστοσύνη χτίζεται πάνω σε σίγουρα θεμέλια.",
+      "product": "FlexOne",
+      "cards": [
+        {
+          "id": 31,
+          "category": "problem",
+          "name": "Το Σύννεφο της Αβεβαιότητας",
+          "meaning": "Η ανασφάλεια για το μέλλον εργασίας δημιουργεί άγχος.",
+          "image": "/images/cards/problem/PROBLEM_B SIDE11.png"
+        },
+        {
+          "id": 32,
+          "category": "prediction",
+          "name": "Το Θεμέλιο της Σιγουριάς",
+          "meaning": "Το 2026 η φροντίδα γίνεται έδαφος.",
+          "image": "/images/cards/prediction/PREDICTION_B SIDE11.png"
+        },
+        {
+          "id": 33,
+          "category": "solution",
+          "name": "Η Πύλη της Εμπιστοσύνης",
+          "meaning": "Μια πύλη που οδηγεί σε κόσμο προνομίων και σιγουριάς.",
+          "image": "/images/cards/solution/SOLUTION_B SIDE11.png"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "meaning": "Η δια βίου μάθηση είναι το διαβατήριο για το μέλλον.",
+      "product": "FlexOne",
+      "cards": [
+        {
+          "id": 34,
+          "category": "problem",
+          "name": "Η Αγωνία της Μάθησης",
+          "meaning": "Το Upskilling είναι πλέον ανάγκη επιβίωσης.",
+          "image": "/images/cards/problem/PROBLEM_B SIDE12.png"
+        },
+        {
+          "id": 35,
+          "category": "prediction",
+          "name": "Η Δύναμη της Μάθησης",
+          "meaning": "Το 2026 η γνώση υψώνει τον άνθρωπο.",
+          "image": "/images/cards/prediction/PREDICTION_B SIDE12.png"
+        },
+        {
+          "id": 36,
+          "category": "solution",
+          "name": "Η Λύση της Μάθησης",
+          "meaning": "Εργαλεία που υποστηρίζουν την εξέλιξη και την μάθηση.",
+          "image": "/images/cards/solution/SOLUTION_B SIDE12.png"
+        }
+      ]
+    }
+  ]
+}

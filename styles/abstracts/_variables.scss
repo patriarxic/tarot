@@ -1,0 +1,395 @@
+// Typography
+$font-primary: var(--font-linotte), system-ui, -apple-system, BlinkMacSystemFont,
+  sans-serif;
+
+// Brand Primary Colors (Orange)
+$brand-primary-1: #331b00;
+$brand-primary-2: #863500;
+$brand-primary-3: #995000;
+$brand-primary-4: #cc6a00;
+$brand-primary-5: #ff8500; // Main brand color
+$brand-primary-6: #ff9d33;
+$brand-primary-7: #ffb666;
+$brand-primary-8: #ffce99;
+$brand-primary-9: #ffe7cc;
+
+// Product Colors - FlexOne (Purple)
+$flexone-primary-1: #201023;
+$flexone-primary-2: #402145;
+$flexone-primary-3: #603168;
+$flexone-primary-4: #8f499c; // Main FlexOne color
+$flexone-primary-5: #9f51ae;
+$flexone-primary-6: #b274be;
+$flexone-primary-7: #c697ce;
+$flexone-primary-8: #d9bade;
+$flexone-primary-9: #ecdcef;
+
+// Product Colors - FlexOne Secondary (Blue)
+$flexone-secondary-1: #071e2c;
+$flexone-secondary-2: #0f3d57;
+$flexone-secondary-3: #165b83;
+$flexone-secondary-4: #1d79af;
+$flexone-secondary-5: #2598da;
+$flexone-secondary-6: #58b0e3;
+$flexone-secondary-7: #7cc1e9;
+$flexone-secondary-8: #a8d6f0;
+$flexone-secondary-9: #d3eaf8;
+
+// Product Colors - Fitpass (Red/Orange)
+$fitpass-primary-1: #2e0d05;
+$fitpass-primary-2: #5c190a;
+$fitpass-primary-3: #8a260f;
+$fitpass-primary-4: #b83314;
+$fitpass-primary-5: #e6441f;
+$fitpass-primary-6: #eb6647;
+$fitpass-primary-7: #f08c75;
+$fitpass-primary-8: #f5b2a3;
+$fitpass-primary-9: #fad9d1;
+
+// Product Colors - Gift (Green)
+$gift-primary-1: #171c1c;
+$gift-primary-2: #2e3837;
+$gift-primary-3: #485756;
+$gift-primary-4: #5c706e;
+$gift-primary-5: #738c8a;
+$gift-primary-6: #8fa3a1;
+$gift-primary-7: #abbab9;
+$gift-primary-8: #c7d1d0;
+$gift-primary-9: #e3e8e8;
+
+// Product Colors - Expense (Blue)
+$expense-primary-1: #011732;
+$expense-primary-2: #032e63;
+$expense-primary-3: #054da7;
+$expense-primary-4: #065bc6;
+$expense-primary-5: #0772f8;
+$expense-primary-6: #398ef9;
+$expense-primary-7: #6aaafb;
+$expense-primary-8: #9cc7fc;
+$expense-primary-9: #cde3fe;
+
+// Neutrals (Grayscale)
+$neutral-1: #000000;
+$neutral-2: #1a1a1a;
+$neutral-3: #333333;
+$neutral-4: #4d4d4d;
+$neutral-5: #666666;
+$neutral-6: #808080;
+$neutral-7: #999999;
+$neutral-8: #b2b2b2;
+$neutral-9: #cccccc;
+$neutral-10: #e5e5e5;
+$white: #ffffff;
+
+// Up Coop - Product Families
+$up-coop-eat: #f59100;
+$up-coop-gift: #c50e1f;
+$up-coop-employees: #009ee3;
+$up-coop-cheque-lire: #0070b8;
+$up-coop-culture: #c5007b;
+
+// Up Coop - Content Pillars
+$content-economic: #51487e;
+$content-environmental: #01b19e;
+$content-social: #79bae3;
+$content-passpartout-1: #f2c023;
+$content-passpartout-2: #ea5e54;
+
+// Product Gradients
+$gradient-brand-all: linear-gradient(
+  to right,
+  $brand-primary-5,
+  $brand-primary-3
+);
+$gradient-flexone: linear-gradient(
+  to right,
+  $flexone-primary-4,
+  $flexone-primary-6
+);
+$gradient-fitpass: linear-gradient(
+  to right,
+  $fitpass-primary-5,
+  $fitpass-primary-3
+);
+$gradient-gift: linear-gradient(135deg, $gift-primary-3, $gift-primary-5);
+$gradient-expense: linear-gradient(
+  to right,
+  $expense-primary-3,
+  $expense-primary-5
+);
+
+// Spacing Scale
+$spacing-xs: 0.25rem; // 4px
+$spacing-sm: 0.5rem; // 8px
+$spacing-md: 1rem; // 16px
+$spacing-lg: 1.5rem; // 24px
+$spacing-xl: 2rem; // 32px
+$spacing-2xl: 3rem; // 48px
+$spacing-3xl: 4rem; // 64px
+$spacing-4xl: 6rem; // 96px
+
+// Typography Scale
+$font-size-xs: 0.75rem; // 12px
+$font-size-sm: 0.875rem; // 14px
+$font-size-base: 1rem; // 16px
+$font-size-lg: 1.125rem; // 18px
+$font-size-xl: 1.25rem; // 20px
+$font-size-2xl: 1.5rem; // 24px
+$font-size-3xl: 1.875rem; // 30px
+$font-size-4xl: 2.25rem; // 36px
+$font-size-5xl: 3rem; // 48px
+
+// Font Weights
+$font-weight-light: 300;
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+$font-weight-extrabold: 800;
+
+// Line Heights
+$line-height-tight: 1.2;
+$line-height-normal: 1.4;
+$line-height-relaxed: 1.6;
+
+// Border Radius
+$border-radius-sm: 0.5rem;
+$border-radius-md: 1rem;
+$border-radius-lg: 1.5rem;
+$border-radius-xl: 2rem;
+$border-radius-2xl: 4rem;
+$border-radius-3xl: 8rem;
+$border-radius-full: 9999px;
+
+// Breakpoints
+$breakpoint-sm: 640px;
+$breakpoint-md: 900px;
+$breakpoint-lg: 1280px;
+$breakpoint-xl: 1440px;
+$breakpoint-2xl: 1920px;
+
+// Container Max Widths
+$container-sm: 640px;
+$container-md: 768px;
+$container-lg: 1024px;
+$container-xl: 1440px;
+
+// Z-Index Scale
+$z-dropdown: 1000;
+$z-sticky: 1020;
+$z-fixed: 1030;
+$z-modal-backdrop: 1040;
+$z-modal: 1050;
+$z-popover: 1060;
+$z-tooltip: 1070;
+
+// Shadows
+$shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+$shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+  0 2px 4px -1px rgba(0, 0, 0, 0.06);
+$shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+  0 4px 6px -2px rgba(0, 0, 0, 0.05);
+$shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+  0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+// Transition Variables
+$transition-fast: 0.05s;
+$transition-normal: 0.2s ease-in-out;
+$transition-slow: 0.4s ease-in-out;
+
+:root {
+  // Typography
+  --font-primary: #{$font-primary};
+
+  // Brand Primary
+  --brand-primary-1: #{$brand-primary-1};
+  --brand-primary-2: #{$brand-primary-2};
+  --brand-primary-3: #{$brand-primary-3};
+  --brand-primary-4: #{$brand-primary-4};
+  --brand-primary-5: #{$brand-primary-5};
+  --brand-primary-6: #{$brand-primary-6};
+  --brand-primary-7: #{$brand-primary-7};
+  --brand-primary-8: #{$brand-primary-8};
+  --brand-primary-9: #{$brand-primary-9};
+
+  // FlexOne Primary (Purple)
+  --flexone-primary-1: #{$flexone-primary-1};
+  --flexone-primary-2: #{$flexone-primary-2};
+  --flexone-primary-3: #{$flexone-primary-3};
+  --flexone-primary-4: #{$flexone-primary-4};
+  --flexone-primary-5: #{$flexone-primary-5};
+  --flexone-primary-6: #{$flexone-primary-6};
+  --flexone-primary-7: #{$flexone-primary-7};
+  --flexone-primary-8: #{$flexone-primary-8};
+  --flexone-primary-9: #{$flexone-primary-9};
+
+  // FlexOne Secondary (Blue)
+  --flexone-secondary-1: #{$flexone-secondary-1};
+  --flexone-secondary-2: #{$flexone-secondary-2};
+  --flexone-secondary-3: #{$flexone-secondary-3};
+  --flexone-secondary-4: #{$flexone-secondary-4};
+  --flexone-secondary-5: #{$flexone-secondary-5};
+  --flexone-secondary-6: #{$flexone-secondary-6};
+  --flexone-secondary-7: #{$flexone-secondary-7};
+  --flexone-secondary-8: #{$flexone-secondary-8};
+  --flexone-secondary-9: #{$flexone-secondary-9};
+
+  // Fitpass
+  --fitpass-primary-1: #{$fitpass-primary-1};
+  --fitpass-primary-2: #{$fitpass-primary-2};
+  --fitpass-primary-3: #{$fitpass-primary-3};
+  --fitpass-primary-4: #{$fitpass-primary-4};
+  --fitpass-primary-5: #{$fitpass-primary-5};
+  --fitpass-primary-6: #{$fitpass-primary-6};
+  --fitpass-primary-7: #{$fitpass-primary-7};
+  --fitpass-primary-8: #{$fitpass-primary-8};
+  --fitpass-primary-9: #{$fitpass-primary-9};
+
+  // Gift
+  --gift-primary-1: #{$gift-primary-1};
+  --gift-primary-2: #{$gift-primary-2};
+  --gift-primary-3: #{$gift-primary-3};
+  --gift-primary-4: #{$gift-primary-4};
+  --gift-primary-5: #{$gift-primary-5};
+  --gift-primary-6: #{$gift-primary-6};
+  --gift-primary-7: #{$gift-primary-7};
+  --gift-primary-8: #{$gift-primary-8};
+  --gift-primary-9: #{$gift-primary-9};
+
+  // Expense
+  --expense-primary-1: #{$expense-primary-1};
+  --expense-primary-2: #{$expense-primary-2};
+  --expense-primary-3: #{$expense-primary-3};
+  --expense-primary-4: #{$expense-primary-4};
+  --expense-primary-5: #{$expense-primary-5};
+  --expense-primary-6: #{$expense-primary-6};
+  --expense-primary-7: #{$expense-primary-7};
+  --expense-primary-8: #{$expense-primary-8};
+  --expense-primary-9: #{$expense-primary-9};
+
+  // Neutrals
+  --neutral-1: #{$neutral-1};
+  --neutral-2: #{$neutral-2};
+  --neutral-3: #{$neutral-3};
+  --neutral-4: #{$neutral-4};
+  --neutral-5: #{$neutral-5};
+  --neutral-6: #{$neutral-6};
+  --neutral-7: #{$neutral-7};
+  --neutral-8: #{$neutral-8};
+  --neutral-9: #{$neutral-9};
+  --neutral-10: #{$neutral-10};
+  --white: #{$white};
+
+  // Up Coop Product Families
+  --up-coop-eat: #{$up-coop-eat};
+  --up-coop-gift: #{$up-coop-gift};
+  --up-coop-employees: #{$up-coop-employees};
+  --up-coop-cheque-lire: #{$up-coop-cheque-lire};
+  --up-coop-culture: #{$up-coop-culture};
+
+  // Content Pillars
+  --content-economic: #{$content-economic};
+  --content-environmental: #{$content-environmental};
+  --content-social: #{$content-social};
+  --content-passpartout-1: #{$content-passpartout-1};
+  --content-passpartout-2: #{$content-passpartout-2};
+
+  // Product Gradients
+  --gradient-brand-all: linear-gradient(
+    to right,
+    #{$brand-primary-5},
+    #{$brand-primary-3}
+  );
+  --gradient-flexone: linear-gradient(
+    to right,
+    #{$brand-primary-5},
+    #{$flexone-primary-4}
+  );
+  --gradient-fitpass: linear-gradient(
+    to right,
+    #{$brand-primary-5},
+    #{$fitpass-primary-5}
+  );
+  --gradient-gift: linear-gradient(
+    to right,
+    #{$brand-primary-5},
+    #{$gift-primary-3}
+  );
+  --gradient-expense: linear-gradient(
+    to right,
+    #{$brand-primary-5},
+    #{$expense-primary-3}
+  );
+
+  // Spacing Scale
+  --spacing-xs: #{$spacing-xs};
+  --spacing-sm: #{$spacing-sm};
+  --spacing-md: #{$spacing-md};
+  --spacing-lg: #{$spacing-lg};
+  --spacing-xl: #{$spacing-xl};
+  --spacing-2xl: #{$spacing-2xl};
+  --spacing-3xl: #{$spacing-3xl};
+  --spacing-4xl: #{$spacing-4xl};
+
+  // Typography Scale
+  --font-size-xs: #{$font-size-xs};
+  --font-size-sm: #{$font-size-sm};
+  --font-size-base: #{$font-size-base};
+  --font-size-lg: #{$font-size-lg};
+  --font-size-xl: #{$font-size-xl};
+  --font-size-2xl: #{$font-size-2xl};
+  --font-size-3xl: #{$font-size-3xl};
+  --font-size-4xl: #{$font-size-4xl};
+  --font-size-5xl: #{$font-size-5xl};
+
+  // Font Weights
+  --font-weight-light: #{$font-weight-light};
+  --font-weight-normal: #{$font-weight-normal};
+  --font-weight-medium: #{$font-weight-medium};
+  --font-weight-semibold: #{$font-weight-semibold};
+  --font-weight-bold: #{$font-weight-bold};
+  --font-weight-extrabold: #{$font-weight-extrabold};
+
+  // Line Heights
+  --line-height-tight: #{$line-height-tight};
+  --line-height-normal: #{$line-height-normal};
+  --line-height-relaxed: #{$line-height-relaxed};
+
+  // Border Radius
+  --border-radius-sm: #{$border-radius-sm};
+  --border-radius-md: #{$border-radius-md};
+  --border-radius-lg: #{$border-radius-lg};
+  --border-radius-xl: #{$border-radius-xl};
+  --border-radius-2xl: #{$border-radius-2xl};
+  --border-radius-3xl: #{$border-radius-3xl};
+  --border-radius-full: #{$border-radius-full};
+
+  // Container Max Widths
+  --container-sm: #{$container-sm};
+  --container-md: #{$container-md};
+  --container-lg: #{$container-lg};
+  --container-xl: #{$container-xl};
+
+  // Shadows
+  --shadow-sm: #{$shadow-sm};
+  --shadow-md: #{$shadow-md};
+  --shadow-lg: #{$shadow-lg};
+  --shadow-xl: #{$shadow-xl};
+
+  // Transitions
+  --transition-fast: #{$transition-fast};
+  --transition-normal: #{$transition-normal};
+  --transition-slow: #{$transition-slow};
+
+  // Focus styles
+  --focus-outline: 2px solid var(--flexone-primary-4);
+  --focus-offset: 2px;
+
+  // Semantic Aliases (for easier usage)
+  --color-primary: #{$flexone-primary-4};
+  --color-secondary: #{$flexone-secondary-6};
+  --color-accent: #{$brand-primary-5};
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+}

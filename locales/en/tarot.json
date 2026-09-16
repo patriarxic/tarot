@@ -1,0 +1,129 @@
+{
+  "fortune": {
+    "phrases": [
+      "See your fortune...",
+      "The cards hold your answer...",
+      "Destiny awaits...",
+      "What does fate reveal?",
+      "Your path is being written...",
+      "The universe speaks through the cards...",
+      "Unlock the mysteries ahead...",
+      "Your future unfolds..."
+    ]
+  },
+  "bubble": {
+    "messages": [
+      "See what the future holds for you...",
+      "Discover your secret...",
+      "The Tarot is calling you..."
+    ]
+  },
+  "categories": {
+    "problem": "Problem",
+    "prediction": "Prediction",
+    "solution": "Solution"
+  },
+  "buttons": {
+    "begin": "Begin your reading",
+    "draw": "Draw Your Cards",
+    "drawing": "Drawing Cards...",
+    "reset": "Draw Again",
+    "reveal": "Reveal",
+    "exit": "Exit"
+  },
+  "instructions": {
+    "clickToReveal": "Click on the cards to reveal your fortune...",
+    "readYourFortune": "Read your fortune",
+    "revealPrompt": "Complete the form to reveal the meaning of your cards",
+    "unlockPrompt": "Submit the form to unlock your future interpretations"
+  },
+  "loading": "Loading...",
+  "meta": {
+    "title": "Tarot - Up Hellas",
+    "description": "Discover your fortune with tarot cards"
+  },
+  "form": {
+    "title": "Reveal Your reading",
+    "subtitle": "Enter your details to unlock the meaning of your cards.",
+    "required": "* Required field",
+    "fields": {
+      "firstName": {
+        "label": "First Name",
+        "placeholder": "e.g. John"
+      },
+      "lastName": {
+        "label": "Last Name",
+        "placeholder": "e.g. Doe"
+      },
+      "email": {
+        "label": "Business Email",
+        "placeholder": "e.g. name@company.com"
+      },
+      "phone": {
+        "label": "Mobile Number",
+        "placeholder": "e.g. 6900000000"
+      },
+      "jobPosition": {
+        "label": "Position in Company",
+        "placeholder": "e.g. HR Manager"
+      },
+      "company": {
+        "label": "Company Name",
+        "placeholder": "e.g. Up Hellas"
+      },
+      "companyVat": {
+        "label": "Company VAT",
+        "placeholder": "e.g. 999999999"
+      },
+      "area": {
+        "label": "Area / Zip Code",
+        "placeholder": "e.g. 10559"
+      },
+      "employeeCount": {
+        "label": "Employees",
+        "placeholder": "e.g. 100"
+      },
+      "marketingConsent": "I wish to receive updates and offers from Up Hellas",
+      "termsAccepted": "I agree to the",
+      "termsLink": "Terms & Conditions",
+      "privacyLink": "Privacy Policy"
+    },
+    "links": {
+      "privacyPolicy": "#",
+      "terms": "#"
+    },
+    "headers": {
+      "personal": "Personal Details",
+      "company": "Company Details"
+    },
+    "errors": {
+      "required": "This field is required",
+      "invalidEmail": "Invalid email",
+      "invalidPhone": "Invalid phone number",
+      "acceptTerms": "You must accept the terms",
+      "submit": "Something went wrong. Please try again.",
+      "minLengthName": "First name must be at least 2 characters",
+      "minLengthLastname": "Last name must be at least 2 characters",
+      "minLengthJob": "Job position must be at least 2 characters",
+      "minLengthCompany": "Company name must be at least 2 characters",
+      "invalidVat": "Please enter a valid VAT number (9 digits)"
+    },
+    "buttons": {
+      "submit": "Submit",
+      "submitting": "Submitting...",
+      "open": "Fill in your details"
+    }
+  },
+  "results": {
+    "title": "Your Reading Revealed",
+    "subtitle": "Thank you for submitting. Here is what the cards say...",
+    "share": {
+      "label": "Share your fortune",
+      "message": "I just found what my future holds! 🔮",
+      "cta": "Discover what fate has in store for you too.",
+      "url": "#"
+    },
+    "trends": "Download HR Predictions",
+    "restart": "Start Over"
+  }
+}

@@ -1,0 +1,137 @@
+@use "../../styles/abstracts" as *;
+
+.cardWrapper {
+  position: relative;
+  z-index: 5;
+
+  &:before {
+    content: "";
+    position: absolute;
+    top: -$spacing-md;
+    right: $spacing-sm;
+    left: $spacing-sm;
+    height: 8rem;
+    border: 0.0625rem solid var(--white);
+    border-bottom: none;
+    border-top-left-radius: $border-radius-sm;
+    border-top-right-radius: $border-radius-sm;
+    opacity: 0.1;
+    mask: linear-gradient(to bottom, #000 0%, transparent 100%);
+  }
+
+  &:after {
+    content: "";
+    position: absolute;
+    border-style: solid;
+    border-width: 0 $spacing-xs $spacing-xs;
+    border-color: transparent transparent var(--neutral-10) transparent;
+    width: 0;
+    height: 0;
+    bottom: calc(100% + $spacing-md);
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0.1;
+  }
+}
+
+.categoryLabel {
+  position: absolute;
+  bottom: calc(100% + $spacing-md + 0.5rem);
+  width: 100%;
+  transition: $transition-normal;
+
+  .hovered & {
+    opacity: 1;
+  }
+}
+
+.categoryText {
+  white-space: nowrap;
+  transition: $transition-normal;
+  text-align: center;
+  width: 100%;
+  font-size: $font-size-sm;
+  text-transform: uppercase;
+  color: var(--flexone-primary-6);
+  font-weight: $font-weight-bold;
+
+  .hovered & {
+    font-size: $font-size-base;
+  }
+
+  @include large-tablet-up {
+    font-size: $font-size-sm;
+  }
+}
+
+.cardContainer {
+  position: relative;
+  z-index: 10;
+  perspective: 62.5rem; // 1000px
+  padding: 0 $spacing-md;
+}
+
+.cardInner {
+  position: relative;
+  width: clamp(5rem, 26vw, 18rem);
+  height: auto;
+  aspect-ratio: 292 / 500;
+  transition: box-shadow 0.3s ease;
+  transform-style: preserve-3d;
+  border-radius: 10%;
+
+  .cardWrapper:hover & {
+    box-shadow: 0 1.25rem 3rem rgba(147, 51, 234, 0.4),
+      0 0.5rem 1.5rem rgba(147, 51, 234, 0.3);
+  }
+
+  &.flipping {
+    box-shadow: 0 1.5rem 4rem rgba($flexone-primary-6, 0.4);
+  }
+
+  &.flipped {
+    transform: rotateY(180deg);
+
+    // Subtle persistent glow after flip completes
+    box-shadow: 0 0 1.5rem rgba(147, 51, 234, 0.15),
+      0 0 0.5rem rgba(147, 51, 234, 0.1);
+  }
+}
+
+.cardBack,
+.cardFront {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  overflow: hidden;
+  border-radius: $border-radius-md;
+}
+
+.cardBack {
+  background: var(--flexone-primary-4);
+}
+
+.backImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cardFront {
+  transform: rotateY(180deg);
+  padding: 0;
+  transition: $transition-fast;
+
+  .hovered & {
+    box-shadow: 0 1.5rem 4rem rgba($flexone-primary-6, 0.4);
+  }
+}
+
+.frontImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
